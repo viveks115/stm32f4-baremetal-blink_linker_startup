@@ -1,4 +1,4 @@
-🟦 STM32F407 Bare-Metal Project (Custom Startup + Linker Script + GCC Toolchain)
+#🟦 STM32F407 Bare-Metal Project (Custom Startup + Linker Script + GCC Toolchain)
 
 This project demonstrates a fully bare-metal firmware setup for the STM32F407 microcontroller:
 
